@@ -27,8 +27,8 @@ npm run build
 
 Learning project (2024).
 
-> **Verification note (2026-12-31):** README/link polish only; not re-built in this pass. Angular 17 workspace — use a Node version supported by Angular 17.
+> **Verification note (2026-12-31):** Verified: `npm install` and `ng build user` succeed and the built app renders — but both `user` and `admin` apps are still the default Angular starter scaffold ("Hello, user"/"Hello, admin"); no authentication UI/logic is implemented yet. The value here is the multi-project + SSR workspace setup.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)
