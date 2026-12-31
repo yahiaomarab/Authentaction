@@ -27,6 +27,8 @@ npm run build
 
 Learning project (2024).
 
+> **Verification note (2026-12-31):** README/link polish only; not re-built in this pass. Angular 17 workspace — use a Node version supported by Angular 17.
+
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
